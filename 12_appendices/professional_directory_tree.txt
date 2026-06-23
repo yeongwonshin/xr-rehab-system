@@ -1,0 +1,24 @@
+XR_Rehab_Professional_System_Directory/
+├── 00_executive_summary/
+├── 01_market_clinical_rationale/
+├── 02_product_strategy/
+├── 03_clinical_programs/
+│   ├── neck_cervical/
+│   ├── low_back_lumbar/
+│   ├── shoulder/
+│   ├── senior_fall_prevention/
+│   └── pain_education/
+├── 04_system_architecture/
+│   ├── xr_client/
+│   ├── ai_motion_engine/
+│   ├── backend_platform/
+│   ├── therapist_dashboard/
+│   └── integration_layer/
+├── 05_ai_data_pipeline/
+├── 06_clinical_workflows/
+├── 07_dashboard_report_templates/
+├── 08_data_model_fhir/
+├── 09_safety_regulatory_quality/
+├── 10_business_model_gtm/
+├── 11_implementation_roadmap/
+└── 12_appendices/

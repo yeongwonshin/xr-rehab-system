@@ -1,0 +1,32 @@
+{
+  "ExerciseSession": {
+    "session_id": "string",
+    "patient_id": "string",
+    "protocol_id": "string",
+    "protocol_version": "string",
+    "started_at": "datetime",
+    "ended_at": "datetime",
+    "device_type": "string",
+    "exercises": [
+      {
+        "exercise_id": "string",
+        "target_reps": "integer",
+        "actual_reps": "integer",
+        "rom_degrees": "number",
+        "form_score": "number",
+        "tempo_score": "number",
+        "compensation_events": "integer",
+        "pain_during": "integer",
+        "safety_flags": [
+          "string"
+        ]
+      }
+    ],
+    "pain_before": "integer",
+    "pain_after": "integer",
+    "rpe": "integer",
+    "session_score": "number",
+    "progression_readiness": "low|medium|high",
+    "therapist_review_required": "boolean"
+  }
+}
